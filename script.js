@@ -7,11 +7,10 @@ const errorMessage = document.getElementById('errorMessage');
 const results = document.getElementById('results');
 
 // Result display elements
-const totalOzEl = document.getElementById('totalOz');
-const breastMilkAmountEl = document.getElementById('breastMilkAmount');
-const formulaOzEl = document.getElementById('formulaOz');
+const totalWaterEl = document.getElementById('totalWater');
+const totalBreastMilkEl = document.getElementById('totalBreastMilk');
+const totalPreparedEl = document.getElementById('totalPrepared');
 const powderGramsEl = document.getElementById('powderGrams');
-const waterOzEl = document.getElementById('waterOz');
 
 // Event Listeners
 form.addEventListener('submit', (e) => {
@@ -112,11 +111,10 @@ function calculateFormula() {
 
 function displayResults(totalOz, breastMilkOz, formulaOz, powderGrams, waterOz) {
     // Format numbers with 1 decimal place for oz, whole numbers for grams
-    totalOzEl.textContent = `${totalOz.toFixed(1)} oz`;
-    breastMilkAmountEl.textContent = `${breastMilkOz.toFixed(1)} oz`;
-    formulaOzEl.textContent = `${formulaOz.toFixed(1)} oz`;
+    totalWaterEl.textContent = `${waterOz.toFixed(1)} oz`;
+    totalBreastMilkEl.textContent = `${breastMilkOz.toFixed(1)} oz`;
+    totalPreparedEl.textContent = `${totalOz.toFixed(1)} oz`;
     powderGramsEl.textContent = `${powderGrams} grams`;
-    waterOzEl.textContent = `${waterOz.toFixed(1)} oz`;
 
     // Show results section
     results.classList.add('show');
