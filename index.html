@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Formula Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Baby Formula Calculator</h1>
+            <p class="subtitle">Calculate the exact amount of formula powder needed for your baby's bottles</p>
+        </header>
+
+        <main>
+            <form id="calculatorForm">
+                <div class="input-group">
+                    <label for="numBottles">Number of Bottles</label>
+                    <input
+                        type="number"
+                        id="numBottles"
+                        name="numBottles"
+                        min="1"
+                        step="1"
+                        required
+                        placeholder="e.g., 4"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="ozPerBottle">Ounces per Bottle</label>
+                    <input
+                        type="number"
+                        id="ozPerBottle"
+                        name="ozPerBottle"
+                        min="0.1"
+                        step="0.1"
+                        required
+                        placeholder="e.g., 6.0"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="breastMilkOz">Ounces of Breast Milk (optional)</label>
+                    <input
+                        type="number"
+                        id="breastMilkOz"
+                        name="breastMilkOz"
+                        min="0"
+                        step="0.1"
+                        value="0"
+                        placeholder="e.g., 0.0"
+                    >
+                </div>
+
+                <div class="error-message" id="errorMessage"></div>
+
+                <button type="submit" class="calculate-btn">Calculate</button>
+            </form>
+
+            <div class="results" id="results">
+                <h2>Results</h2>
+
+                <div class="result-primary">
+                    <div class="result-label">Formula Powder Needed</div>
+                    <div class="result-value-primary" id="powderGrams">0 grams</div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-label">Total Liquid Needed</div>
+                        <div class="result-value" id="totalOz">0 oz</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">Breast Milk</div>
+                        <div class="result-value" id="breastMilkAmount">0 oz</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">Formula Needed</div>
+                        <div class="result-value" id="formulaOz">0 oz</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">Water Needed</div>
+                        <div class="result-value" id="waterOz">0 oz</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p class="note">
+                <strong>Note:</strong> This calculator uses the standard ratio of 4.35 grams of powder per fluid ounce of formula.
+                Always follow your pediatrician's recommendations and your formula's specific instructions.
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
